@@ -117,6 +117,14 @@ section{padding:76px 0}
 .join-step:before{content:"0" counter(step);display:block;color:var(--green2);font:800 28px "DM Sans";margin-bottom:12px}
 .join-step h3{font-size:19px;color:var(--green);margin-bottom:7px}
 .join-step p{color:var(--muted);font-size:15px;margin:0}
+.playlist-section{background:#fff}
+.playlist-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.playlist-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 24px #123d2c0a}
+.playlist-card h3{font-size:19px;color:var(--green);margin:0 0 8px}
+.playlist-card p{font-size:15px;color:var(--muted);margin:0}
+.playlist-status{display:inline-flex;margin-top:14px;padding:6px 11px;border-radius:30px;background:#fff6d9;color:#604b12;font-size:13px;font-weight:800}
+.playlist-notice{margin-top:22px;padding:18px 20px;border:1px solid #ebdfb7;background:#fff8e4;border-radius:16px;color:#594b24;font-size:14px}
+.playlist-frame{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin-top:16px;background:#f0f4e9}
 .student-box{background:linear-gradient(120deg,#fff8e4,#f2f6e9);border:1px solid #ebdfb7;border-radius:26px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}
 .student-box h2{font-size:29px;color:var(--green);margin-bottom:10px}
 .student-box p{color:#58675c;max-width:700px}
@@ -187,6 +195,7 @@ body.en [data-en]{display:revert}
   <a href="#about"><span data-ne>हाम्रो बारेमा</span><span data-en>About</span></a>
   <a href="#classes"><span data-ne>तयारी कक्षा</span><span data-en>Courses</span></a>
   <a href="#features"><span data-ne>हाम्रा सुविधा</span><span data-en>Features</span></a>
+  <a href="#video-lessons"><span data-ne>भिडियो कक्षा</span><span data-en>Video lessons</span></a>
   <a href="#students"><span data-ne>विद्यार्थी क्षेत्र</span><span data-en>Students</span></a>
   <a href="#contact"><span data-ne>सम्पर्क</span><span data-en>Contact</span></a>
   <button class="lang" id="lang" type="button">EN</button>
@@ -243,8 +252,8 @@ body.en [data-en]{display:revert}
   <p><span data-ne>कृषि सेवाका विभिन्न तहका परीक्षार्थीका लागि लक्षित अनलाइन तयारी कक्षा।</span><span data-en>Focused online preparation classes for different levels of Agriculture Service examinations.</span></p>
  </div>
  <div class="class-grid">
-  <article class="class-card"><div class="level">४</div><h3><span data-ne>कृषि चौथो तह (JTA)</span><span data-en>Agriculture 4th Level (JTA)</span></h3><p><span data-ne>चौथो तहको पाठ्यक्रमअनुसार आधारभूत तथा प्राविधिक विषयको व्यवस्थित तयारी।</span><span data-en>Structured preparation in foundational and technical subjects based on the 4th-level syllabus.</span></p><span class="time">◷ <span data-ne>कक्षा समय: बेलुका ६:०० बजे</span><span data-en>Class time: 6:00 PM</span></span><a class="btn green" href="https://wa.me/9779763251680?text=मलाई कृषि चौथो तह (JTA) को तयारी कक्षाबारे जानकारी चाहियो।" target="_blank" rel="noopener"><span data-ne>विवरण लिनुहोस् →</span><span data-en>Enquire now →</span></a></article>
-  <article class="class-card"><div class="level">५</div><h3><span data-ne>कृषि पाँचौँ तह (JT)</span><span data-en>Agriculture 5th Level (JT)</span></h3><p><span data-ne>पाँचौँ तहको परीक्षालाई लक्षित विषयगत अध्ययन, प्रश्न अभ्यास र नियमित मूल्याङ्कन।</span><span data-en>Subject-focused study, question practice and regular assessment for the 5th-level examination.</span></p><span class="time">◷ <span data-ne>कक्षा समय: बेलुका ६:०० बजे</span><span data-en>Class time: 6:00 PM</span></span><a class="btn green" href="https://wa.me/9779763251680?text=मलाई कृषि पाँचौँ तह (JT) को तयारी कक्षाबारे जानकारी चाहियो।" target="_blank" rel="noopener"><span data-ne>विवरण लिनुहोस् →</span><span data-en>Enquire now →</span></a></article>
+  <article class="class-card"><div class="level">४</div><h3><span data-ne>कृषि चौथो तह (JTA)</span><span data-en>Agriculture 4th Level (JTA)</span></h3><p><span data-ne>चौथो तहको पाठ्यक्रमअनुसार आधारभूत तथा प्राविधिक विषयको व्यवस्थित तयारी।</span><span data-en>Structured preparation in foundational and technical subjects based on the 4th-level syllabus.</span></p><span class="time">◷ <span data-ne>कक्षा समय: बिहान (AM) र बेलुका ६:०० बजे</span><span data-en>Class time: Morning (AM) and 6:00 PM</span></span><a class="btn green" href="https://wa.me/9779763251680?text=मलाई कृषि चौथो तह (JTA) को तयारी कक्षाबारे जानकारी चाहियो।" target="_blank" rel="noopener"><span data-ne>विवरण लिनुहोस् →</span><span data-en>Enquire now →</span></a></article>
+  <article class="class-card"><div class="level">५</div><h3><span data-ne>कृषि पाँचौँ तह (JT)</span><span data-en>Agriculture 5th Level (JT)</span></h3><p><span data-ne>पाँचौँ तहको परीक्षालाई लक्षित विषयगत अध्ययन, प्रश्न अभ्यास र नियमित मूल्याङ्कन।</span><span data-en>Subject-focused study, question practice and regular assessment for the 5th-level examination.</span></p><span class="time">◷ <span data-ne>कक्षा समय: बिहान (AM) र बेलुका ६:०० बजे</span><span data-en>Class time: Morning (AM) and 6:00 PM</span></span><a class="btn green" href="https://wa.me/9779763251680?text=मलाई कृषि पाँचौँ तह (JT) को तयारी कक्षाबारे जानकारी चाहियो।" target="_blank" rel="noopener"><span data-ne>विवरण लिनुहोस् →</span><span data-en>Enquire now →</span></a></article>
   <article class="class-card"><div class="level">७</div><h3><span data-ne>कृषि अधिकृत सातौँ तह</span><span data-en>Agriculture Officer 7th Level</span></h3><p><span data-ne>अधिकृत तहको परीक्षाका लागि गहन विषयगत तयारी, विश्लेषणात्मक अध्ययन र अभ्यास।</span><span data-en>In-depth subject preparation, analytical learning and practice for the Officer-level examination.</span></p><span class="time">◷ <span data-ne>कक्षा समय: बेलुका ७:३० बजे</span><span data-en>Class time: 7:30 PM</span></span><a class="btn green" href="https://wa.me/9779763251680?text=मलाई कृषि अधिकृत सातौँ तहको तयारी कक्षाबारे जानकारी चाहियो।" target="_blank" rel="noopener"><span data-ne>विवरण लिनुहोस् →</span><span data-en>Enquire now →</span></a></article>
  </div>
  <p class="package-note"><span data-ne>कक्षा शुल्क, प्याकेज तथा भर्नासम्बन्धी विस्तृत जानकारीका लागि हामीलाई सम्पर्क गर्नुहोस्।</span><span data-en>Contact us for detailed information about fees, packages and admission.</span></p>
@@ -285,7 +294,25 @@ body.en [data-en]{display:revert}
   <div class="join-step"><h3><span data-ne>तयारी सुरु गर्नुहोस्</span><span data-en>Begin your preparation</span></h3><p><span data-ne>कक्षा तथा उपलब्ध अनलाइन अध्ययन सामग्रीसँग जोडिएर पढाइ सुरु गर्नुहोस्।</span><span data-en>Start learning through classes and available online resources.</span></p></div>
  </div>
 </div></section>
-<section id="students"><div class="wrap"><div class="student-box">
+
+<section class="playlist-section" id="video-lessons"><div class="wrap">
+ <div class="section-head">
+  <div class="kicker"><span data-ne>रेकर्डेड भिडियो कक्षा</span><span data-en>Recorded video lessons</span></div>
+  <h2><span data-ne>तहअनुसार भिडियो पाठ</span><span data-en>Video lessons by course level</span></h2>
+  <p><span data-ne>भर्ना भएका विद्यार्थीका लागि उपलब्ध रेकर्डेड कक्षा। भिडियो पहुँचका लागि आफ्नो Google Classroom प्रयोग गर्नुहोस्।</span><span data-en>Recorded lessons for enrolled students. Please use your Google Classroom for video access.</span></p>
+ </div>
+ <div class="playlist-grid" id="playlistGrid">
+  <article class="playlist-card"><h3><span data-ne>कृषि चौथो तह (JTA)</span><span data-en>Agriculture 4th Level (JTA)</span></h3><p><span data-ne>भिडियो कक्षा प्राप्त गर्न MANBI Google Classroom मा जानुहोस्।</span><span data-en>Open your MANBI Google Classroom to access recorded lessons.</span></p><span class="playlist-status"><span data-ne>विद्यार्थी पहुँच</span><span data-en>Student access</span></span></article>
+  <article class="playlist-card"><h3><span data-ne>कृषि पाँचौँ तह (JT)</span><span data-en>Agriculture 5th Level (JT)</span></h3><p><span data-ne>भिडियो कक्षा प्राप्त गर्न MANBI Google Classroom मा जानुहोस्।</span><span data-en>Open your MANBI Google Classroom to access recorded lessons.</span></p><span class="playlist-status"><span data-ne>विद्यार्थी पहुँच</span><span data-en>Student access</span></span></article>
+  <article class="playlist-card"><h3><span data-ne>कृषि अधिकृत सातौँ तह</span><span data-en>Agriculture Officer 7th Level</span></h3><p><span data-ne>भिडियो कक्षा प्राप्त गर्न MANBI Google Classroom मा जानुहोस्।</span><span data-en>Open your MANBI Google Classroom to access recorded lessons.</span></p><span class="playlist-status"><span data-ne>विद्यार्थी पहुँच</span><span data-en>Student access</span></span></article>
+ </div>
+ <div class="playlist-notice">
+  <b><span data-ne>सुरक्षा जानकारी:</span><span data-en>Access note:</span></b>
+  <span data-ne> यो वेबसाइट GitHub Pages मा चल्ने भएकाले यसमा मात्र राखिएको पासवर्ड वा लुकाइएको playlist link सुरक्षित हुँदैन। भुक्तानी गरेका विद्यार्थीलाई मात्र भिडियो देखाउन Firebase/Supabase जस्तो सुरक्षित login र approval सेवा जोड्नुपर्छ। अहिलेका लागि भिडियोहरू Google Classroom भित्रै राखिएका छन्।</span>
+  <span data-en> Because this site runs on GitHub Pages, a password or hidden playlist link stored only in the website is not secure. To show videos only to paid students, we must connect a secure login and approval service such as Firebase or Supabase. For now, keep the videos inside Google Classroom.</span>
+ </div>
+</div></section>
+\n<section id="students"><div class="wrap"><div class="student-box">
  <div><div class="kicker"><span data-ne>विद्यार्थी क्षेत्र</span><span data-en>Student access</span></div><h2><span data-ne>भर्ना भइसकेका विद्यार्थीका लागि</span><span data-en>Already enrolled at MANBI?</span></h2>
  <p><span data-ne>आफ्नो तहअनुसार WhatsApp मा Classroom access को अनुरोध पठाउनुहोस्। विवरण पुष्टि भएपछि तपाईंलाई Google Classroom मा जोडिनेछ। उपलब्ध Zoom link, PDF नोट्स र रेकर्डेड भिडियोहरू Classroom मार्फत प्राप्त गर्न सक्नुहुनेछ।</span><span data-en>Send a Google Classroom access request through WhatsApp for your level. After verification, you will be added to the classroom, where available Zoom links, PDF notes and recorded videos can be accessed.</span></p></div>
  <div class="student-actions">
@@ -312,6 +339,42 @@ body.en [data-en]{display:revert}
 </main>
 <footer><div class="wrap"><span>© <span id="year"></span> MANBI Education Institute. <span data-ne>सर्वाधिकार सुरक्षित।</span><span data-en>All rights reserved.</span></span><span data-ne>कृषि लोकसेवा तयारीका लागि समर्पित</span><span data-en>Dedicated to Agriculture Loksewa Preparation</span></div></footer>
 <script>
+/*
+ * MANBI PLAYLIST SETTINGS — edit this section in GitHub when managing playlists.
+ *
+ * Paste only the YouTube playlist ID (the value after "list=" in the playlist URL).
+ * Example URL: https://www.youtube.com/playlist?list=PLxxxxxxxx
+ *
+ * IMPORTANT:
+ * ENABLE_PUBLIC_PLAYLIST_EMBEDS is deliberately false.
+ * If you change it to true, the playlists below will be embedded publicly on this
+ * GitHub Pages website. Anyone who visits the site may be able to watch them.
+ * Do not enable public embeds for paid-student-only lessons. Use a secure
+ * authenticated backend before displaying paid playlists on this public website.
+ */
+const ENABLE_PUBLIC_PLAYLIST_EMBEDS = false;
+const MANBI_PLAYLISTS = [
+  { course: "Agriculture 4th Level (JTA)", playlistId: "" },
+  { course: "Agriculture 5th Level (JT)", playlistId: "" },
+  { course: "Agriculture Officer 7th Level", playlistId: "" }
+];
+
+// Public embedding is intentionally disabled until secure student authentication is added.
+if (ENABLE_PUBLIC_PLAYLIST_EMBEDS) {
+  const grid = document.getElementById("playlistGrid");
+  grid.innerHTML = MANBI_PLAYLISTS.map(item => {
+    if (!item.playlistId) return "";
+    const safeId = encodeURIComponent(item.playlistId);
+    return `<article class="playlist-card"><h3>${item.course}</h3>
+      <iframe class="playlist-frame"
+        src="https://www.youtube-nocookie.com/embed/videoseries?list=${safeId}"
+        title="${item.course} playlist" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </article>`;
+  }).join("");
+}
+
 const langButton=document.getElementById('lang');
 function setLang(en){
  document.body.classList.toggle('en',en);
